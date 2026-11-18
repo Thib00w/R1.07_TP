@@ -31,3 +31,11 @@ if __name__ == "__main__":
     assert date_correct([2, 9, 0, 2, 1, 9, 0, 0]) == False     
     assert date_correct([2, 9, 0, 2, 2, 0, 0, 0]) == True    
     print("Tous les tests passent")
+    # Partie quizz
+    print(date_correct([1,2,0,7,1,9,2,3]))
+    print(date_correct([3,1,0,4,1,9,9,9]))
+    print(date_correct([2,9,0,2,2,0,2,2]))
+    print(date_correct([2,8,0,2,2,0,0,2]))
+    print(date_correct([3,1,0,6,2,0,2,3]))
+    print(date_correct([3,2,0,5,2,0,2,4]))
+    print(date_correct([0,0,0,5,2,0,2,2]))
