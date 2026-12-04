@@ -23,7 +23,6 @@ def wagonIsIn(txt: str, motif: str = "wagon"):
             j += 1
         if j == m:
             return i
-
     return -1
 
 def occ_wagon(txt: str, motif: str = "wagon"):
