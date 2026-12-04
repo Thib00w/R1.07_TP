@@ -12,7 +12,7 @@ def best_client(dico:dict):
     for client, vente in dico.items():
         if best_vente < vente:
             best_vente = vente
-            best_c[0] = client
-        if best_vente == vente:
+            best_c = [client]
+        elif best_vente == vente:
             best_c.append(client)
     return best_c
